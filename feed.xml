@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+
+  <channel>
+    <title>Jayface – Official RSS Feed</title>
+    <link>https://jayface.com/</link>
+    <description>Official album releases from Jayface, electronic music producer and DJ.</description>
+    <language>en</language>
+    <copyright>© Jayface</copyright>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <atom:link href="https://jayface.com/feed.xml"
+               rel="self"
+               type="application/rss+xml"/>
+
+    <!-- Beyond The Light (2026) -->
+    <item>
+      <title>Beyond The Light Album (2026)</title>
+      <link>https://jayface.com/release/beyondthelight</link>
+      <guid isPermaLink="true">https://jayface.com/release/beyondthelight</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>Jayface's fifth album, Beyond The Light, brings together trance and techno in an eleven-track electronic journey.</p>
+        <p>
+          <a href="https://jayface.com/release/beyondthelight">
+            <img src="https://jayface.com/images/releases/jayface-beyond-the-light-album-cover-jyfcmscalb004.jpg"
+                 alt="Jayface – Beyond The Light Album (2026)"
+                 width="800" height="800"/>
+          </a>
+        </p>
+        <p>
+          <a href="https://music.apple.com/us/album/beyond-the-light-album/6832052435">Apple Music</a> ·
+          <a href="https://open.spotify.com/album/264vx9HrSMsd7eqbRjBWcZ">Spotify</a> ·
+          <a href="https://tidal.com/album/beyond-the-light-album/576939957">Tidal</a> ·
+          <a href="https://music.amazon.com/albums/B0HQVKQYW6">Amazon Music</a> ·
+          <a href="https://www.beatport.com/release/beyond-the-light-album/7696450">Beatport</a> ·
+          <a href="https://www.deezer.com/hu/album/1141230241">Deezer</a>
+        </p>
+        <p><a href="https://jayface.com/release/beyondthelight">View album on Jayface.com</a></p>
+      ]]></description>
+    </item>
+
+    <!-- Drifting Worlds (2025) -->
+    <item>
+      <title>Drifting Worlds Album (2025)</title>
+      <link>https://jayface.com/release/driftingworlds</link>
+      <guid isPermaLink="true">https://jayface.com/release/driftingworlds</guid>
+      <pubDate>Mon, 07 Apr 2025 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>Drifting Worlds is Jayface's third album, exploring electronic music through a collection of trance-driven sounds and melodic journeys.</p>
+        <p>
+          <a href="https://jayface.com/release/driftingworlds">
+            <img src="https://jayface.com/images/releases/jayface-drifting-worlds-album-cover-jyfcmiscalb003.jpg"
+                 alt="Jayface – Drifting Worlds Album (2025)"
+                 width="800" height="800"/>
+          </a>
+        </p>
+        <p>
+          <a href="https://music.apple.com/us/album/drifting-worlds-album/1796866566">Apple Music</a> ·
+          <a href="https://open.spotify.com/album/5yEalwu20bw9Cvtesk9w1h">Spotify</a> ·
+          <a href="https://tidal.com/album/418476108">Tidal</a> ·
+          <a href="https://music.amazon.com/albums/B0DXFZ4RRS">Amazon Music</a> ·
+          <a href="https://www.beatport.com/release/drifting-worlds-album/4943776">Beatport</a>
+        </p>
+        <p><a href="https://jayface.com/release/driftingworlds">View album on Jayface.com</a></p>
+      ]]></description>
+    </item>
+
+    <!-- Meet Her At The Club (2023) -->
+    <item>
+      <title>Meet Her At The Club Album (2023)</title>
+      <link>https://jayface.com/release/meetherattheclub</link>
+      <guid isPermaLink="true">https://jayface.com/release/meetherattheclub</guid>
+      <pubDate>Mon, 11 Dec 2023 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>Jayface's second album, spanning uplifting and progressive trance to tech house.</p>
+        <p>
+          <a href="https://jayface.com/release/meetherattheclub">
+            <img src="https://jayface.com/images/releases/jayface-meet-her-at-the-club-album-cover-jyfcmscalb002.jpg"
+                 alt="Jayface – Meet Her At The Club Album (2023)"
+                 width="800" height="800"/>
+          </a>
+        </p>
+        <p>
+          <a href="https://music.apple.com/us/album/meet-her-at-the-club-album/1715048744">Apple Music</a> ·
+          <a href="https://open.spotify.com/album/786v0bMAXrSxLIOi108jJU">Spotify</a> ·
+          <a href="https://tidal.com/album/326658419">Tidal</a> ·
+          <a href="https://music.amazon.com/albums/B0CMK1LHQQ">Amazon Music</a> ·
+          <a href="https://www.beatport.com/release/meet-her-at-the-club-album/4329084">Beatport</a>
+        </p>
+        <p><a href="https://jayface.com/release/meetherattheclub">View album on Jayface.com</a></p>
+      ]]></description>
+    </item>
+
+    <!-- The Album (2022) -->
+    <item>
+      <title>The Album (2022)</title>
+      <link>https://jayface.com/release/thealbum22</link>
+      <guid isPermaLink="true">https://jayface.com/release/thealbum22</guid>
+      <pubDate>Wed, 07 Dec 2022 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>Jayface's first full-length album, bringing together releases ranging from progressive to uplifting trance.</p>
+        <p>
+          <a href="https://jayface.com/release/thealbum22">
+            <img src="https://jayface.com/images/releases/jayface-the-album-1-cover-jyfcmiscalb001.jpg"
+                 alt="Jayface – The Album (2022)"
+                 width="800" height="800"/>
+          </a>
+        </p>
+        <p>
+          <a href="https://music.apple.com/us/album/the-album/1643411839">Apple Music</a> ·
+          <a href="https://open.spotify.com/album/2u9XjzOnZsIqRga81ngGzS">Spotify</a> ·
+          <a href="https://tidal.com/album/246225533">Tidal</a> ·
+          <a href="https://music.amazon.com/albums/B0BCV1S8XF">Amazon Music</a> ·
+          <a href="https://www.beatport.com/release/the-album/3858880">Beatport</a>
+        </p>
+        <p><a href="https://jayface.com/release/thealbum22">View album on Jayface.com</a></p>
+      ]]></description>
+    </item>
+
+    <!-- Summer Trance Dreams (2009) -->
+    <item>
+      <title>Summer Trance Dreams Album (2009)</title>
+      <link>https://jayface.com/release/summertrancedrms</link>
+      <guid isPermaLink="true">https://jayface.com/release/summertrancedrms</guid>
+      <pubDate>Tue, 15 Sep 2009 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>Summer Trance Dreams is Jayface's 2009 album, moving across electronic styles from minimal house to trance.</p>
+        <p>
+          <a href="https://jayface.com/release/summertrancedrms">
+            <img src="https://jayface.com/images/releases/jayface-summer-trance-dreams-album-cover-jyfcmscb009.jpg"
+                 alt="Jayface – Summer Trance Dreams Album (2009)"
+                 width="800" height="800"/>
+          </a>
+        </p>
+        <p>
+          <a href="https://music.apple.com/us/album/summer-trance-dreams-2009-album/1650728713">Apple Music</a> ·
+          <a href="https://open.spotify.com/album/1FQKTINb5KreZvQYJYTZaL">Spotify</a> ·
+          <a href="https://tidal.com/album/255277891">Tidal</a> ·
+          <a href="https://music.amazon.com/albums/B0BJVM6313">Amazon Music</a> ·
+          <a href="https://www.beatport.com/release/summer-trance-dreams-2009-album/3909185">Beatport</a>
+        </p>
+        <p><a href="https://jayface.com/release/summertrancedrms">View album on Jayface.com</a></p>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>
