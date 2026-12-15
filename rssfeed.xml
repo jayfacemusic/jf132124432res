@@ -10,7 +10,7 @@
     <language>en</language>
     <copyright>© Jayface</copyright>
     <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0100</lastBuildDate>
-    <atom:link href="https://jayface.com/feed.xml"
+    <atom:link href="https://jayface.com/rssfeed.xml"
                rel="self"
                type="application/rss+xml"/>
 
