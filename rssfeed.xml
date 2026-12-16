@@ -6,25 +6,13 @@
   <channel>
     <title>Jayface – Official RSS Feed</title>
     <link>https://jayface.com/</link>
-    <description>Official album releases from Jayface, electronic music producer and DJ.</description>
+    <description>Official music releases, essays, stories, and creative updates from Jayface, electronic music producer and DJ.</description>
     <language>en</language>
     <copyright>© Jayface</copyright>
-    <lastBuildDate>Tue, 16 Dec 2026 15:38:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 16 Dec 2026 16:06:00 +0100</lastBuildDate>
     <atom:link href="https://jayface.com/rssfeed.xml"
                rel="self"
                type="application/rss+xml"/>
-
-    <!-- Beyond The Light Album: The Story Behind -->
-    <item>
-      <title>Beyond The Light Album: The Story Behind</title>
-      <link>https://jayface.com/essays/beyond-the-light-story</link>
-      <guid isPermaLink="true">https://jayface.com/essays/beyond-the-light-story</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[
-        <p>An exploration of the twenty-year vision behind Beyond The Light, Jayface's fifth album, its musical diversity, artistic concept, and the independent creative process behind its realization.</p>
-        <p><a href="https://jayface.com/essays/beyond-the-light-story">Read the full essay on Jayface.com</a></p>
-      ]]></description>
-    </item>
        
     <!-- Beyond The Light (2026) -->
     <item>
@@ -49,7 +37,55 @@
           <a href="https://www.beatport.com/release/beyond-the-light-album/7696450">Beatport</a> ·
           <a href="https://www.deezer.com/hu/album/1141230241">Deezer</a>
         </p>
-        <p><a href="https://jayface.com/release/beyondthelight">View album on Jayface.com</a></p>
+        <p><a href="https://jayface.com/release/beyondthelight">View album on jayface.com</a></p>
+      ]]></description>
+    </item>
+
+    <!-- Beyond The Light Album: The Story Behind -->
+    <item>
+      <title>Beyond The Light Album: The Story Behind</title>
+      <link>https://jayface.com/essays/beyond-the-light-story</link>
+      <guid isPermaLink="true">https://jayface.com/essays/beyond-the-light-story</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>An exploration of the twenty-year vision behind Beyond The Light, Jayface's fifth album, its musical diversity, artistic concept, and the independent creative process behind its realization.</p>
+        <p><a href="https://jayface.com/essays/beyond-the-light-story">Read the full essay on jayface.com</a></p>
+      ]]></description>
+    </item>
+
+    <!-- Who Is Jayface? (2026) -->
+    <item>
+      <title>Who Is Jayface?</title>
+      <link>https://jayface.com/essays/who-is-jayface</link>
+      <guid isPermaLink="true">https://jayface.com/essays/who-is-jayface</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>An introduction to Jayface, the electronic music producer and DJ, exploring his musical identity, creative evolution, visual work, Jayface Music, Jayface Radio, and the creative world built over more than two decades.</p>
+        <p><a href="https://jayface.com/essays/who-is-jayface">Read the full article on jayface.com</a></p>
+      ]]></description>
+    </item>
+
+    <!-- Looking Back at Drifting Worlds (2026) -->
+    <item>
+      <title>Looking Back at Drifting Worlds</title>
+      <link>https://jayface.com/essays/looking-back-at-drifting-worlds</link>
+      <guid isPermaLink="true">https://jayface.com/essays/looking-back-at-drifting-worlds</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>A personal reflection on music, memory, and the creative journey behind Drifting Worlds. Looking back a year after its release, Jayface explores the album's musical worlds, the stories behind its ten tracks, and how an album gradually becomes part of an artist's creative history.</p>
+        <p><a href="https://jayface.com/essays/looking-back-at-drifting-worlds">Read the full essay on jayface.com</a></p>
+      ]]></description>
+    </item>
+
+    <!-- The Birth of Melodies (2026) -->
+    <item>
+      <title>The Birth of Melodies</title>
+      <link>https://jayface.com/essays/the-birth-of-melodies</link>
+      <guid isPermaLink="true">https://jayface.com/essays/the-birth-of-melodies</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>A personal account of more than two decades of making music, from the earliest experiments with tracker programs and the birth of the Jayface identity to the albums, releases, creative milestones, and unexpected turns that shaped the journey.</p>
+        <p><a href="https://jayface.com/essays/the-birth-of-melodies">Read the full essay on jayface.com</a></p>
       ]]></description>
     </item>
 
@@ -75,7 +111,7 @@
           <a href="https://music.amazon.com/albums/B0DXFZ4RRS">Amazon Music</a> ·
           <a href="https://www.beatport.com/release/drifting-worlds-album/4943776">Beatport</a>
         </p>
-        <p><a href="https://jayface.com/release/driftingworlds">View album on Jayface.com</a></p>
+        <p><a href="https://jayface.com/release/driftingworlds">View album on jayface.com</a></p>
       ]]></description>
     </item>
 
@@ -101,7 +137,7 @@
           <a href="https://music.amazon.com/albums/B0CMK1LHQQ">Amazon Music</a> ·
           <a href="https://www.beatport.com/release/meet-her-at-the-club-album/4329084">Beatport</a>
         </p>
-        <p><a href="https://jayface.com/release/meetherattheclub">View album on Jayface.com</a></p>
+        <p><a href="https://jayface.com/release/meetherattheclub">View album on jayface.com</a></p>
       ]]></description>
     </item>
 
@@ -127,7 +163,7 @@
           <a href="https://music.amazon.com/albums/B0BCV1S8XF">Amazon Music</a> ·
           <a href="https://www.beatport.com/release/the-album/3858880">Beatport</a>
         </p>
-        <p><a href="https://jayface.com/release/thealbum22">View album on Jayface.com</a></p>
+        <p><a href="https://jayface.com/release/thealbum22">View album on jayface.com</a></p>
       ]]></description>
     </item>
 
@@ -153,7 +189,7 @@
           <a href="https://music.amazon.com/albums/B0BJVM6313">Amazon Music</a> ·
           <a href="https://www.beatport.com/release/summer-trance-dreams-2009-album/3909185">Beatport</a>
         </p>
-        <p><a href="https://jayface.com/release/summertrancedrms">View album on Jayface.com</a></p>
+        <p><a href="https://jayface.com/release/summertrancedrms">View album on jayface.com</a></p>
       ]]></description>
     </item>
 
